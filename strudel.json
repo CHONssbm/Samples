@@ -68,7 +68,5 @@
     "Industrial Loops/synthAmbience.wav",
     "Industrial Loops/tribal130.wav"
   ],
-  "voice": [
-    "Voice Samples/1950sMonologue.wav"
-  ]
+  "voice": ["Voice Samples/1950sMonologue.wav"]
 }
